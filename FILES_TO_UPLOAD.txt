@@ -1,0 +1,64 @@
+MediaAV Auftragsportal - Files to Upload to Hosting
+
+========================================
+REQUIRED FILES FOR HOSTING DEPLOYMENT
+========================================
+
+📁 CORE APPLICATION FILES:
+✓ index.php           - Main application (converted from HTML)
+✓ api.php             - REST API endpoints
+✓ config.php          - Database & security configuration
+✓ .env                - Environment variables (HOSTING READY)
+
+📁 DATABASE & SETUP:
+✓ database.sql        - Database schema with correct password hash
+✓ install.php         - Automatic installation script
+
+📁 SECURITY & PERFORMANCE:
+✓ .htaccess           - Production security headers & optimization
+
+📁 DOCUMENTATION:
+✓ DEPLOYMENT.md       - Complete hosting setup guide
+✓ README.md           - Application documentation
+
+========================================
+FILES TO EXCLUDE FROM UPLOAD
+========================================
+❌ XAMPP_SETUP.md      - Local XAMPP setup only
+❌ status_check.php    - Local testing tool
+❌ test.php            - Local testing tool
+❌ FILES_TO_UPLOAD.txt - This file
+
+========================================
+HOSTING CONFIGURATION
+========================================
+
+🔧 Database Credentials (configured):
+- Host: localhost
+- Database: u325342171_mediaav_orders
+- Username: u325342171_mediaav
+- Password: 8AW6cgVjH/j>
+
+🌐 Application URL:
+- https://auftrag.mediaav.eu
+
+🔐 Default Login:
+- Username: admin
+- Password: admin123
+
+========================================
+UPLOAD INSTRUCTIONS
+========================================
+
+1️⃣ Upload all REQUIRED files to your hosting root directory
+2️⃣ Set file permissions: 644 for PHP files, 755 for directories
+3️⃣ Visit: https://auftrag.mediaav.eu/install.php
+4️⃣ Click "Install Database" to setup tables
+5️⃣ Delete install.php after installation
+6️⃣ Login as admin and change default password
+
+========================================
+READY FOR PRODUCTION! 🚀
+========================================
+
+Your MediaAV Auftragsportal is fully configured and ready for hosting deployment!
